@@ -1,0 +1,10 @@
+{
+  "name": "repodeck",
+  "version": "0.1.0",
+  "description": "Edit your Repodeck page of links from Claude Code: cards, backgrounds, themes, translations and code maps.",
+  "author": { "name": "Adham Haitham", "url": "https://github.com/adhamhaithameid" },
+  "homepage": "https://adhamhaithameid.github.io/repodeck/",
+  "repository": "https://github.com/adhamhaithameid/repodeck",
+  "license": "MIT",
+  "mcpServers": { "repodeck": { "command": "npx", "args": ["--yes", "github:adhamhaithameid/repodeck", "mcp"] } }
+}

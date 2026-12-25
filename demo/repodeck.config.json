@@ -1,0 +1,53 @@
+{
+  "$schema": "../src/config/schema.json",
+  "version": 1,
+  "site": {
+    "title": { "en": "Adham Haitham", "ar": "أدهم هيثم" },
+    "description": { "en": "Software engineer and product designer in Cairo. This is everything I build and keep running.", "ar": "مهندس برمجيات ومصمم منتجات في القاهرة. هنا كل ما أبنيه وأحافظ عليه." },
+    "logo": "assets/adham.jpg"
+  },
+  "languages": [{ "code": "en", "name": "English" }, { "code": "ar", "name": "العربية", "dir": "rtl" }],
+  "theme": { "mode": "auto", "toggle": true, "font": "system", "radius": 16 },
+  "background": {
+    "type": "pattern", "pattern": "hero/topography", "opacity": 0.5, "scale": 1, "rotation": 0,
+    "light": { "foreground": "#a9b8c2" }, "dark": { "foreground": "#33444f" }
+  },
+  "sections": [
+    {
+      "id": "main",
+      "cards": [
+        { "id": "onemark", "title": "OneMark", "description": { "en": "Reads a Markdown file exactly the way GitHub shows it, offline, on every platform.", "ar": "يعرض ملفات Markdown تمامًا كما يعرضها GitHub، دون اتصال، وعلى كل المنصات." }, "size": "giant", "columns": 3, "icon": "file-text", "href": "https://adhamhaithameid.github.io/onemark/", "surface": { "style": "solid", "light": "#ffcf33", "dark": "#ffcf33" }, "buttons": [{ "kind": "visit", "style": "solid" }, { "kind": "custom", "style": "soft", "label": { "en": "Source", "ar": "المصدر" }, "icon": "github", "href": "https://github.com/adhamhaithameid/onemark" }, { "kind": "share", "style": "soft", "iconOnly": true }] },
+        { "id": "spellbook", "title": "Spellbook", "description": { "en": "Keeps AI skills and prompts as cards. Drag one into any agent.", "ar": "يحفظ مهارات وأوامر الذكاء الاصطناعي كبطاقات تسحبها إلى أي وكيل." }, "size": "tall", "icon": "sparkles", "href": "https://github.com/adhamhaithameid/spellbook", "surface": { "style": "solid", "light": "#0b5c8a", "dark": "#0f6d9f" }, "buttons": [{ "kind": "visit", "style": "soft" }] },
+        { "id": "classroom", "title": "Classroom Quick Downloader", "description": { "en": "A browser extension that downloads every file of a Google Classroom at once.", "ar": "إضافة للمتصفح تنزّل كل ملفات Google Classroom دفعة واحدة." }, "size": "wide", "icon": "graduation-cap", "href": "https://adhamhaithameid.github.io/Classroom-Quick-Downloader/", "surface": { "style": "glass", "opacity": 0.55, "blur": 12 }, "buttons": [{ "kind": "visit" }, { "kind": "copy", "style": "ghost" }] }
+      ]
+    },
+    {
+      "id": "mac",
+      "title": { "en": "Mac apps", "ar": "تطبيقات ماك" },
+      "description": { "en": "Small menu bar tools. Free, and nothing leaves your Mac.", "ar": "أدوات صغيرة في شريط القوائم. مجانية ولا يغادر أي شيء جهازك." },
+      "cards": [
+        { "id": "keepawake", "title": "KeepAwake", "description": { "en": "Keeps the Mac awake.", "ar": "يبقي الماك مستيقظًا." }, "size": "square", "icon": "coffee", "href": "https://github.com/adhamhaithameid/KeepAwake" },
+        { "id": "keepclean", "title": "KeepClean", "description": { "en": "Locks keys while you clean.", "ar": "يقفل المفاتيح أثناء التنظيف." }, "size": "square", "icon": "lock", "href": "https://github.com/adhamhaithameid/KeepClean" },
+        { "id": "keepmirror", "title": "KeepMirror", "description": { "en": "A mirror in the menu bar.", "ar": "مرآة في شريط القوائم." }, "size": "square", "icon": "camera", "href": "https://github.com/adhamhaithameid/KeepMirror" },
+        { "id": "mac-suite", "title": "Mac Suite", "description": { "en": "All three in one install.", "ar": "الثلاثة في تثبيت واحد." }, "size": "square", "icon": "boxes", "href": "https://github.com/adhamhaithameid/mac-suite" }
+      ]
+    },
+    {
+      "id": "find-me",
+      "title": { "en": "Find me", "ar": "تواصل معي" },
+      "cards": [
+        { "id": "github", "title": "GitHub", "size": "row", "icon": "github", "href": "https://github.com/adhamhaithameid", "buttons": [{ "kind": "visit", "iconOnly": true, "style": "ghost" }] },
+        { "id": "linkedin", "title": "LinkedIn", "size": "row", "icon": "linkedin", "href": "https://www.linkedin.com/in/adhamhaithameid/", "buttons": [{ "kind": "visit", "iconOnly": true, "style": "ghost" }] },
+        { "id": "floorplan-map", "title": { "en": "Code map", "ar": "خريطة الكود" }, "size": "row", "columns": 1, "icon": "map", "href": "map:floorplan" },
+        { "id": "graphify-map", "title": { "en": "Code graph", "ar": "رسم الكود" }, "size": "row", "columns": 1, "icon": "chart-network", "href": "map:graphify" },
+        { "id": "index-map", "title": { "en": "Code index", "ar": "فهرس الكود" }, "size": "row", "columns": 1, "icon": "database", "href": "map:codebase-index" },
+        { "id": "all-links", "title": { "en": "All links", "ar": "كل الروابط" }, "size": "row", "columns": 1, "icon": "link", "href": "https://linktr.ee/Adhamhaithameid" }
+      ]
+    }
+  ],
+  "addons": [
+    { "id": "floorplan", "enabled": true, "publish": true, "autoUpdate": true, "target": ".." },
+    { "id": "graphify", "enabled": true, "publish": true, "autoUpdate": true, "target": ".." },
+    { "id": "codebase-index", "enabled": true, "publish": true, "autoUpdate": true, "target": ".." }
+  ]
+}

@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.repodeck/
+.claude/cache/
+.DS_Store
+*.log
+.env*

@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.adhamhaithameid/repodeck",
+  "title": "Repodeck",
+  "description": "Edit a self-hosted page of links: cards, backgrounds, themes, translations and code maps.",
+  "version": "0.1.0",
+  "repository": { "url": "https://github.com/adhamhaithameid/repodeck", "source": "github" },
+  "websiteUrl": "https://adhamhaithameid.github.io/repodeck/",
+  "packages": [{ "registryType": "npm", "identifier": "repodeck", "version": "0.1.0", "transport": { "type": "stdio" }, "packageArguments": [{ "type": "positional", "value": "mcp" }] }]
+}

@@ -1,0 +1,151 @@
+# Classic list
+Polka Pin
+Polka Halftone
+Dots Grid
+Carbon Fiber
+Diamond Grid
+Honeycomb
+Honeycomb Filled
+Paper
+Paper Thin
+Graph Paper
+Graph Paper Dashed
+Graph Paper Dotted
+Graph Paper 45°
+Circuit Grid
+Cross
+Rhombus
+ZigZag
+ZigZag 3D
+Isometric
+Triangle
+Triangle 2
+X-Cross Pattern
+Chevron
+Checkerboard
+Diamond
+Tartan
+Flower Pattern
+Tiled Rosette
+Abstract Wave
+Moon
+Triple-Axis Overlay
+Diagonal
+Diagonal v2
+Diagonal v3
+Lines
+Lines v2
+Lines v3
+Lines v4
+Lines v3 Dashed
+Lines v3 Dotted
+Lines v4 Dashed
+Lines v4 Dotted
+Wide Diagonal
+Classic Candy Stripe
+Dark Triple Band
+Pinstripe Accent
+Dual Color Dashes
+Retro Sport Stripe
+Rainbow Micro Stripes
+Dual Accent Ruling
+Barber Pole
+Monochrome Escalator
+Light Notebook Lines
+Scanlines
+Circles
+Wavy
+Ripple
+Interlocking Arcs
+Interlocking Arcs Thin
+Wave Lines
+Wave Lines Vertical
+Scalloped
+# Hero Patterns
+Jigsaw
+Overcast
+Formal Invitation
+Topography
+Texture
+Jupiter
+Architect
+Cutout
+Hideout
+Graph Paper
+YYY
+Squares
+Falling Triangles
+Piano Man
+Pie Factory
+Dominos
+Hexagons
+Charlie Brown
+Autumn
+Temple
+Stamp Collection
+Death Star
+Church on Sunday
+I Like Food
+Overlapping Hexagons
+4 Point Stars
+Bamboo
+Bathroom Floor
+Cork Screw
+Happy Intersection
+Kiwi
+Lips
+Lisbon
+Random Shapes
+Steel Beams
+Tiny Checkers
+X Equals
+Anchors Away
+Bevel Circle
+Brick Wall
+Fancy Rectangles
+Heavy Rain
+Overlapping Circles
+Plus
+Rounded Plus Connected
+Volcano Lamp
+Wiggle
+Bubbles
+Cage
+Connections
+Current
+Diagonal Stripes
+Flipped Diamonds
+Floating Cogs
+Glamorous
+Houndstooth
+Leaf
+Lines in Motion
+Moroccan
+Morphing Diamonds
+Rails
+Rain
+Skulls
+Squares in Squares
+Stripes
+Tic Tac Toe
+Zig Zag
+Aztec
+Bank Note
+Boxes
+Circles & Squares
+Circuit Board
+Curtain
+Diagonal Lines
+Endless Clouds
+Eyes
+Floor Tile
+Groovy
+Intersecting Circles
+Melt
+Overlapping Diamonds
+Parkay Floor
+Pixel Dots
+Polka Dots
+Signal
+Slanted Stars
+Wallpaper

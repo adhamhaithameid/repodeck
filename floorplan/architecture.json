@@ -1,0 +1,185 @@
+{
+  "$schema": "floorplan/architecture@1",
+  "audience": "developers",
+  "project": {
+    "name": "Repodeck",
+    "summary": "One config file becomes one page of links for one repository. The manager, a command line and an MCP server all edit that file.",
+    "entrypoints": [
+      "bin/repodeck.mjs",
+      "src/server.mjs",
+      "src/mcp.mjs"
+    ]
+  },
+  "nodes": [
+    {
+      "id": "cli",
+      "label": "Command line",
+      "kind": "script",
+      "summary": "Reads the command and calls the right part: init, build, serve, addons or mcp. Without a command it opens the manager.",
+      "paths": [
+        "bin/**",
+        "src/index.mjs"
+      ]
+    },
+    {
+      "id": "setup",
+      "label": "Project setup",
+      "kind": "feature",
+      "summary": "Reads the README, package file, Git and GitHub, and writes the first config, the workflow and the AI client setup.",
+      "paths": [
+        "src/init.mjs",
+        "templates/**"
+      ]
+    },
+    {
+      "id": "config",
+      "label": "Config",
+      "kind": "data",
+      "summary": "The schema, the checks, the edits and the safe save of repodeck.config.json.",
+      "paths": [
+        "src/config/**"
+      ]
+    },
+    {
+      "id": "site",
+      "label": "Public page",
+      "kind": "ui",
+      "summary": "Turns the config into one HTML page, with 149 patterns and the icon set.",
+      "paths": [
+        "src/site/**"
+      ]
+    },
+    {
+      "id": "manager",
+      "label": "Manager",
+      "kind": "ui",
+      "summary": "The editor on your computer, with a live preview. It is never published.",
+      "paths": [
+        "src/manager/**"
+      ]
+    },
+    {
+      "id": "server",
+      "label": "Server",
+      "kind": "service",
+      "summary": "Serves the manager on your computer, or the page alone when you host it yourself.",
+      "paths": [
+        "src/server.mjs"
+      ]
+    },
+    {
+      "id": "build",
+      "label": "Site build",
+      "kind": "script",
+      "summary": "Writes the static site for GitHub Pages, and leaves out cards for maps that do not exist.",
+      "paths": [
+        "src/build.mjs"
+      ]
+    },
+    {
+      "id": "mcp",
+      "label": "MCP server",
+      "kind": "service",
+      "summary": "Gives AI clients the same edits as the manager.",
+      "paths": [
+        "src/mcp.mjs"
+      ]
+    },
+    {
+      "id": "addons",
+      "label": "Add-ons",
+      "kind": "feature",
+      "summary": "Installs, updates and runs Floorplan, Graphify, Codebase index and your own add-ons.",
+      "paths": [
+        "src/addons/**"
+      ]
+    },
+    {
+      "id": "project",
+      "label": "Project scripts and tests",
+      "kind": "test",
+      "summary": "Tests, the vendored artwork script, the read-only demo, and the build of the project website.",
+      "paths": [
+        "test/**",
+        "scripts/**",
+        "landing/**",
+        "demo/**"
+      ]
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "kind": "external",
+      "summary": "Holds the config, hosts the page, describes public projects and serves the add-on releases.",
+      "hosts": [
+        "api.github.com",
+        "github.com"
+      ]
+    },
+    {
+      "id": "registries",
+      "label": "Package registries",
+      "kind": "external",
+      "summary": "PyPI and npm answer which add-on version is the latest.",
+      "hosts": [
+        "pypi.org",
+        "registry.npmjs.org"
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "id": "publish",
+      "title": "An edit reaches the public page",
+      "steps": [
+        {
+          "node": "manager",
+          "note": "You change a card, save, commit and push."
+        },
+        {
+          "node": "github",
+          "note": "The workflow starts."
+        },
+        {
+          "node": "addons",
+          "note": "A job without publish rights updates and runs the add-ons."
+        },
+        {
+          "node": "build",
+          "note": "The static site is written."
+        },
+        {
+          "node": "site",
+          "note": "Visitors see the new page."
+        }
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "node": "config",
+      "title": "Start with the config",
+      "note": "Everything else reads or edits this one file."
+    },
+    {
+      "node": "setup",
+      "title": "The first page",
+      "note": "One command makes the page from what the repository already says."
+    },
+    {
+      "node": "site",
+      "title": "The page",
+      "note": "A pure function from config to HTML, shared by the build and the preview."
+    },
+    {
+      "node": "manager",
+      "title": "The editor",
+      "note": "It runs on your computer only."
+    },
+    {
+      "node": "mcp",
+      "title": "AI clients",
+      "note": "They use the same edit functions as the manager."
+    }
+  ]
+}

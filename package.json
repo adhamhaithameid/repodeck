@@ -1,0 +1,67 @@
+{
+  "name": "repodeck",
+  "version": "0.1.0",
+  "description": "One page for every link your project has. Cards, 149 backgrounds, light and dark, code maps and an MCP server.",
+  "type": "module",
+  "bin": {
+    "repodeck": "bin/repodeck.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./schema.json": "./src/config/schema.json"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates",
+    "assets",
+    "demo/repodeck.config.json",
+    "demo/assets",
+    "docs",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "dev": "node bin/repodeck.mjs --root demo",
+    "build": "node scripts/build-pages.mjs",
+    "test": "node --test test/*.test.mjs",
+    "typecheck": "tsc -p jsconfig.json",
+    "check": "npm run typecheck && npm test && npm run build",
+    "vendor": "node scripts/vendor.mjs"
+  },
+  "keywords": [
+    "links",
+    "dashboard",
+    "portfolio",
+    "link-in-bio",
+    "github-pages",
+    "mcp",
+    "mcp-server",
+    "self-hosted",
+    "graphify",
+    "floorplan",
+    "codebase-index"
+  ],
+  "author": "Adham Haitham (https://github.com/adhamhaithameid)",
+  "license": "MIT",
+  "mcpName": "io.github.adhamhaithameid/repodeck",
+  "homepage": "https://adhamhaithameid.github.io/repodeck/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adhamhaithameid/repodeck.git"
+  },
+  "bugs": "https://github.com/adhamhaithameid/repodeck/issues",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3"
+  },
+  "devDependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@types/node": "^26.6.12",
+    "lucide-static": "^1.96.0",
+    "marked": "^18.4.4",
+    "typescript": "^7.1.2"
+  }
+}

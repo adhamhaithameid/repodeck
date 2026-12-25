@@ -1,0 +1,7 @@
+node_modules
+dist
+.git
+.repodeck
+demo/dist
+demo/.repodeck
+floorplan

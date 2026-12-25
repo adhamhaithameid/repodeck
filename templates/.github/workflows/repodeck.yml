@@ -1,0 +1,68 @@
+# Builds the page and publishes it to GitHub Pages.
+# Setup, one time: repository Settings > Pages > Source > GitHub Actions.
+name: Repodeck
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '0 5 * * 1' # Every Monday: newest add-ons, fresh maps.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # Add-ons are code from other projects. This job can read the repository, and nothing else.
+  maps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: Update and run the add-ons
+        run: npx --yes github:adhamhaithameid/repodeck addons sync --published
+        continue-on-error: true # A broken add-on must not take the page down.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: maps
+          path: .repodeck/public
+          include-hidden-files: true
+          if-no-files-found: ignore
+
+  deploy:
+    needs: maps
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v8
+        continue-on-error: true # There is no artifact when no map shows on the page.
+        with:
+          name: maps
+          path: .repodeck/public
+      - name: Build
+        run: npx --yes github:adhamhaithameid/repodeck build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v5

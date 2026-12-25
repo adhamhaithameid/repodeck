@@ -1,0 +1,6 @@
+{
+  "name": "repodeck",
+  "description": "One page for every link your project has.",
+  "owner": { "name": "Adham Haitham", "url": "https://github.com/adhamhaithameid" },
+  "plugins": [{ "name": "repodeck", "source": "./", "description": "Edit your Repodeck page of links from Claude Code." }]
+}

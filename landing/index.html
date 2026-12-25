@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repodeck: one page for every link your project has</title>
+<meta name="description" content="A free, open source links page that you host yourself. Cards, 149 backgrounds, light and dark, code maps and an MCP server for AI clients.">
+<meta property="og:title" content="Repodeck">
+<meta property="og:description" content="One page for every link your project has. Host it on GitHub Pages or your own server.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://adhamhaithameid.github.io/repodeck/manager.png">
+<meta name="theme-color" content="#ffcf33">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="landing.css">
+<script type="module" src="landing.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="hero">
+  <div class="ground" aria-hidden="true"></div>
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="./"><img src="mark.svg" alt="" width="36" height="36">Repodeck</a>
+    <div><a href="docs/">Docs</a><a href="https://github.com/adhamhaithameid/repodeck">GitHub</a></div>
+  </nav>
+  <header class="wrap lead">
+    <h1>One page for every link your project has</h1>
+    <p>The app, the docs, the code, the downloads. Put them on one page that you design and host yourself, free on GitHub Pages.</p>
+    <div class="actions">
+      <a class="button" href="demo/">Open the live demo</a>
+      <button class="command" type="button" data-copy="npx github:adhamhaithameid/repodeck"><code>npx github:adhamhaithameid/repodeck</code><span>Copy</span></button>
+    </div>
+  </header>
+  <div class="wrap picker">
+    <p id="picker-label">Try a background on this page</p>
+    <div class="swatches" role="group" aria-labelledby="picker-label"></div>
+  </div>
+</div>
+
+<main id="main">
+  <section class="wrap demo">
+    <h2>This is a real page</h2>
+    <p>It is the demo that you see first, with the links of the person who makes Repodeck. Switch it to Arabic or to dark, or scroll it.</p>
+    <iframe src="demo/" title="Live Repodeck demo" loading="lazy"></iframe>
+  </section>
+
+  <section class="wrap">
+    <h2>Five card sizes, one grid</h2>
+    <p>Give the main link the most room. Add buttons to visit, share, copy or download. On a phone, the grid closes up to two columns.</p>
+    <ul class="sizes">
+      <li class="giant"><b>Giant</b><span>The link that matters most</span></li>
+      <li class="tall"><b>Tall</b><span>A side link that still stands out</span></li>
+      <li class="square"><b>Square</b><span>Equal links in a set</span></li>
+      <li class="square"><b>Square</b><span>Add an icon or a picture</span></li>
+      <li class="row"><b>Row</b><span>Half the page</span></li>
+      <li><b>Row</b><span>Or a quarter</span></li>
+      <li><b>Row</b><span>Or a quarter</span></li>
+      <li class="wide"><b>Wide</b><span>One link across the page</span></li>
+    </ul>
+  </section>
+
+  <section class="ink">
+    <div class="wrap split">
+      <div>
+        <h2>Change it on your computer or on GitHub</h2>
+        <p>The manager runs on your computer. Change cards, colours, languages and any of the 149 backgrounds, with the page beside you. Push, and the page updates.</p>
+        <p>The page has no login and no admin area. Anyone can select <b>Edit on GitHub</b>, change the file and send you a pull request.</p>
+        <a class="button" href="docs/editing.html">See every way to edit</a>
+      </div>
+      <img src="manager.png" alt="The manager, with the pattern gallery on the left and a live preview on the right" width="1440" height="900" loading="lazy">
+    </div>
+  </section>
+
+  <section class="wrap split chat">
+    <div>
+      <h2>Or ask your AI client</h2>
+      <p>Repodeck has an MCP server. Claude, Cursor, Codex and other clients can add cards, pick backgrounds, translate every text and run the add-ons. A wrong edit is refused, and the page stays as it was.</p>
+      <a class="button" href="docs/ai-clients.html">Connect a client</a>
+    </div>
+    <ol>
+      <li><q>Add my three repos as square cards.</q><code>add_cards</code></li>
+      <li><q>Use bathroom floor, rotated 45 degrees.</q><code>update_config</code></li>
+      <li><q>Translate the page into Arabic.</q><code>set_translations</code></li>
+    </ol>
+  </section>
+
+  <section class="wrap">
+    <h2>Maps of your code, if you want them</h2>
+    <p>Three optional add-ons make a page about the code itself. Repodeck installs the newest version inside your project, updates it every week on GitHub, and reminds you when an update is ready. The links open the maps of Repodeck itself.</p>
+    <ul class="maps">
+      <li><a href="demo/maps/floorplan/">Floorplan</a><span>Reads like a system diagram, from parts down to files.</span></li>
+      <li><a href="demo/maps/graphify/">Graphify</a><span>A knowledge graph of modules and how they connect.</span></li>
+      <li><a href="demo/maps/codebase-index/">Codebase index</a><span>Files, symbols, languages and the busiest hubs.</span></li>
+    </ul>
+    <p>Add your own from a folder or a GitHub repository. <a href="docs/add-ons.html">Read how</a>.</p>
+  </section>
+
+  <section class="wrap start">
+    <h2>Run it inside your repository</h2>
+    <button class="command big" type="button" data-copy="npx github:adhamhaithameid/repodeck init"><code>npx github:adhamhaithameid/repodeck init</code><span>Copy</span></button>
+    <p>It reads your README, package file and GitHub data, makes the first page, adds the GitHub Pages workflow and installs the add-ons. You need Node 20 or newer. <a href="docs/getting-started.html">Follow the full guide</a>, or <a href="docs/hosting.html">host it on your own server</a>.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="demo/assets/adham.jpg" alt="Adham Haitham" width="96" height="96">
+    <div>
+      <h2>Made and maintained by Adham Haitham</h2>
+      <p>Software engineer and product designer in Cairo.</p>
+      <p><a href="https://github.com/adhamhaithameid">GitHub</a><a href="https://www.linkedin.com/in/adhamhaithameid/">LinkedIn</a><a href="https://linktr.ee/Adhamhaithameid">All links</a></p>
+    </div>
+    <small>MIT licence. Hero Patterns by <a href="https://heropatterns.com">Steve Schoger</a>, CC BY 4.0.</small>
+  </div>
+</footer>
+<p class="live" role="status"></p>
+</body>
+</html>
